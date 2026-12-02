@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#238fccfba9a9cd9a50ed07cb0bce348cee5ed7e2"
+    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#3ce2dcf017ef9527367adb2fe04136fa7e73ff08"
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
