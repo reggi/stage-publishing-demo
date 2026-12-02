@@ -1,6 +1,6 @@
 {
   "name": "@dopler-effect-2019/staged-publishing-demo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Demo package for OIDC staged publishing with template-oss",
   "main": "lib/index.js",
   "files": [
