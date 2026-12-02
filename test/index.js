@@ -1,0 +1,7 @@
+const assert = require('node:assert/strict')
+const { test } = require('node:test')
+const { greet } = require('../lib/index.js')
+
+test('greets the supplied name', () => {
+  assert.equal(greet('npm'), 'Hello, npm!')
+})

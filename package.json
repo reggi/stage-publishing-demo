@@ -1,0 +1,45 @@
+{
+  "name": "@dopler-effect-2019/staged-publishing-demo",
+  "version": "0.1.0",
+  "description": "Demo package for OIDC staged publishing with template-oss",
+  "main": "lib/index.js",
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "scripts": {
+    "test": "node --test './test/**/*.js'",
+    "template-oss-apply": "template-oss-apply --force",
+    "eslint": "eslint \"**/*.{js,cjs,ts,mjs,jsx,tsx}\"",
+    "lint": "npm run eslint",
+    "lintfix": "npm run eslint -- --fix",
+    "postlint": "template-oss-check",
+    "snap": "node --test --test-update-snapshots './test/**/*.js'",
+    "test:cover": "node --test --experimental-test-coverage --test-timeout=3000 --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-branches=100 './test/**/*.js'",
+    "posttest": "npm run lint"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": "^24.15.0"
+  },
+  "devDependencies": {
+    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#238fccfba9a9cd9a50ed07cb0bce348cee5ed7e2"
+  },
+  "templateOSS": {
+    "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
+    "publish": true,
+    "publishMode": "stage",
+    "lockfile": true,
+    "testRunner": "node:test",
+    "version": "5.1.1"
+  },
+  "author": "GitHub Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reggi/stage-publishing-demo.git"
+  }
+}
