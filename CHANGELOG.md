@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.2](https://github.com/reggi/stage-publishing-demo/compare/v0.1.1...v0.1.2) (2026-12-03)
+### Bug Fixes
+* [`5efe6ef`](https://github.com/reggi/stage-publishing-demo/commit/5efe6efc7208be2b83668876e3cbd7091420a929) [#8](https://github.com/reggi/stage-publishing-demo/pull/8) unblock staged release finalization (#8) (@reggi, @Copilot)
+* [`5b3b722`](https://github.com/reggi/stage-publishing-demo/commit/5b3b722572f6f5a1b1c560db9bcbb24effe378fc) [#7](https://github.com/reggi/stage-publishing-demo/pull/7) improve staged release manager instructions (#7) (@reggi, @Copilot)
+
 ## [0.1.1](https://github.com/reggi/stage-publishing-demo/compare/v0.1.0...v0.1.1) (2026-12-02)
 ### Bug Fixes
 * [`bdffb3e`](https://github.com/reggi/stage-publishing-demo/commit/bdffb3ecf667782aafae6d0c2391861686a64e38) [#5](https://github.com/reggi/stage-publishing-demo/pull/5) correct the demo bootstrap status (#5) (@reggi, @Copilot)
