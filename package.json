@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#2fe23faea366f3fad92763dfbc25ae7ec833a93a"
+    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#b9a4a58dcc159280d80c2be283f0c43e8aa2d3ee"
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
@@ -47,7 +47,7 @@
         ".github/workflows/post-dependabot.yml": true
       }
     },
-    "version": "5.1.1"
+    "version": "5.2.0"
   },
   "author": "GitHub Inc.",
   "repository": {
