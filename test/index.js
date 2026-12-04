@@ -5,3 +5,7 @@ const { greet } = require('../lib/index.js')
 test('greets the supplied name', () => {
   assert.equal(greet('npm'), 'Hello, npm!')
 })
+
+test('trims whitespace around the supplied name', () => {
+  assert.equal(greet('  npm  '), 'Hello, npm!')
+})
