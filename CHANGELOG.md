@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.4](https://github.com/reggi/stage-publishing-demo/compare/v0.1.3...v0.1.4) (2026-12-04)
+### Bug Fixes
+* [`e445e73`](https://github.com/reggi/stage-publishing-demo/commit/e445e73dd73750574a8050ada18626528a0a77de) [#13](https://github.com/reggi/stage-publishing-demo/pull/13) normalize whitespace inside demo names (#13) (@reggi, @Copilot)
+
 ## [0.1.3](https://github.com/reggi/stage-publishing-demo/compare/v0.1.2...v0.1.3) (2026-12-04)
 ### Bug Fixes
 * [`ce82275`](https://github.com/reggi/stage-publishing-demo/commit/ce82275159043d449797a8b0da21750aa13e2c63) [#12](https://github.com/reggi/stage-publishing-demo/pull/12) disable macOS CI in publishing demo (#12) (@reggi, @Copilot)
