@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.3](https://github.com/reggi/stage-publishing-demo/compare/v0.1.2...v0.1.3) (2026-12-04)
+### Bug Fixes
+* [`ce82275`](https://github.com/reggi/stage-publishing-demo/commit/ce82275159043d449797a8b0da21750aa13e2c63) [#12](https://github.com/reggi/stage-publishing-demo/pull/12) disable macOS CI in publishing demo (#12) (@reggi, @Copilot)
+* [`8e794ba`](https://github.com/reggi/stage-publishing-demo/commit/8e794badbb504bdc20ac188e2f7f9f437fbb863e) [#10](https://github.com/reggi/stage-publishing-demo/pull/10) trim demo names and enable release readiness (#10) (@reggi, @Copilot)
+
 ## [0.1.2](https://github.com/reggi/stage-publishing-demo/compare/v0.1.1...v0.1.2) (2026-12-03)
 ### Bug Fixes
 * [`5efe6ef`](https://github.com/reggi/stage-publishing-demo/commit/5efe6efc7208be2b83668876e3cbd7091420a929) [#8](https://github.com/reggi/stage-publishing-demo/pull/8) unblock staged release finalization (#8) (@reggi, @Copilot)
