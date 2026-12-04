@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#0de0c2646442baf6cafe7609cd21d8972848b169"
+    "@npmcli/template-oss": "git+https://github.com/reggi/template-oss.git#7eddc9431db9f27d66d782ab2bf238b7e5ffdce0"
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
@@ -36,6 +36,7 @@
     "publishMode": "stage",
     "lockfile": true,
     "testRunner": "node:test",
+    "macCI": false,
     "dependabot": false,
     "rootRepo": {
       "add": {
